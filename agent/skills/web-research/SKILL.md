@@ -88,6 +88,8 @@ Flag when:
 
 Match the requested deliverable. Use the following structure for a substantial research report; narrow answers need only the conclusion, citations, and relevant uncertainty.
 
+If the user requests a saved report and `research-writing` is available, use it for the artifact. Otherwise answer in chat; completing an investigation does not by itself authorize a file write.
+
 ```markdown
 ## Research: [Topic]
 

@@ -37,7 +37,7 @@ Edit the owning module or convention, not every similar build file. Explain the 
 
 Select one narrow repository-supported command that answers the actual uncertainty: for example a module's configured compile task for a compiler issue, or configuration-specific `dependencyInsight` for a resolution issue. These are alternatives, not a sequence. Do not run `help`, compilation, tests and `build` in succession. Never run a formatter unless explicitly requested.
 
-Session execution policy takes precedence: propose the command when execution is not authorized; share the single allowed invocation with the coordinator when it is. A failed check stops validation and automatic repair; report its exact command and error and await instructions. Never retry, substitute another check, weaken gates, add baselines or suppress failures.
+The active execution policy governs command selection, execution and any recovery. Share the check with the coordinator. Report the exact command and result; never substitute another check, weaken gates, add baselines or suppress failures.
 
 Return the failing layer and evidence, minimal patch, compatibility reason, one recommended check with its actual/unrun status, and any unresolved risk. Use the repository wrapper, not a globally installed Gradle.
 

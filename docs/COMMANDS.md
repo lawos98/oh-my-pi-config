@@ -11,7 +11,7 @@ instructions, not shell commands or permission sandboxes.
 | [developer-docs](../agent/commands/developer-docs.md) | Creates, updates, regenerates or improves source-backed docs and their visuals. `audit` reports gaps without edits. | `/developer-docs regenerate onboarding journeys` | All |
 | [arena](../agent/commands/arena.md) | Compares approaches, then follows the chosen available command's workflow once. | `/arena developer-docs explain the request flow` | All |
 | [pr-comments](../agent/commands/pr-comments.md) | Reads all PR comments, writes `PR_COMMENTS.md`, and applies supported fixes locally. Does not reply on GitHub. | `/pr-comments 42` | Backend, frontend |
-| [simplify-code](../agent/commands/simplify-code.md) | Removes unnecessary complexity while preserving behavior. State the target in the conversation first. | `/simplify-code` | Backend, frontend |
+| `research-report` | Saves cited findings locally without editing the research subject. | `/research-report compare deployment options` | Research |
 | [task-context](../agent/commands/task-context.md) | Saves requirements, decisions, acknowledged trade-offs, evidence, full links, paths and pending work in `<TICKET>-CONTEXT.md` at the repository root. | `/task-context` or `/task-context PROJ-123 focus on the pending API design` | All |
 
 ## Arguments and limits
@@ -40,7 +40,8 @@ instructions, not shell commands or permission sandboxes.
 - `/arena <command> <prompt>`: the target must be available in the current profile.
   It does not wrap shell commands or arbitrary built-in UI actions. It uses extra model work.
 - `/learn`: does not automatically select newly created skills in launcher profiles.
-- `/simplify-code`: makes local edits; it does not commit, push, or switch branches.
+- `/research-report`: omit the argument to save findings from the active conversation or supply a topic and optional output path. By default in a repository it writes `research/<topic-slug>.md`. It does not publish or silently overwrite reports.
+- For local simplification, ask to simplify the target without changing behavior or use the `simplify` skill.
 - `/task-context [JIRA-TICKET] [additional task context]`: an explicit ticket overrides
   a ticket detected in the current branch. Missing or ambiguous tickets require a
   decision; directory names are not used as ticket evidence. Refreshes an existing

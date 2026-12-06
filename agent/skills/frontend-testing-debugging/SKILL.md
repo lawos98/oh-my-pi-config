@@ -64,6 +64,8 @@ Required sequence:
 
 For each UI-changing action, collect the cheapest proof that the next state is correct: fresh DOM snapshot, visible text/state, URL change, focused control, toast, modal, screenshot, or console log.
 
+For docs and content-heavy surfaces, exercise one real reader task at a narrow viewport and with the keyboard. Check focus order, readable zoom/reflow, and any affected navigation, search or media control. Keep automated accessibility scans supplementary; a clean scan does not prove that the task is usable. Reuse the installed browser harness rather than introducing a new runtime or network probe.
+
 ### Required Browser Checks
 
 Run these checks before claiming the rendered app works:
