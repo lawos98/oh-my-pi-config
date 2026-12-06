@@ -17,11 +17,14 @@ For each behavioral claim, record the source path and symbol, configuration entr
 5. Review the generated site, including navigation, media controls, reduced-motion behavior, and any repository subpath.
 6. Publish only after separate approval of the destination and content. A successful local build is not permission to upload it.
 
+> [!IMPORTANT]
+> Keep private notes outside the site's source directory. Omitting a page from navigation does not prevent it from being published.
+
 ## What the template provides
 
 The three pages are a working guide to this workflow. [Diagrams and video](media.md) describes local media delivery. [API references](api.md) describes an optional read-only API reference. Code fences contain illustrative integration patterns, not active links to missing assets.
 
-The configuration uses system fonts and normal page navigation. Source files live in `docs/`; generated output lives in `site/`. Keep generated output, the local environment, caches, and private notes out of source reviews and publication inputs. Do not place credentials anywhere under `docs/`: files there can become public assets even when they are absent from navigation.
+The configuration follows system appearance and offers light and dark overrides, system fonts, built-in search, code copy and full page navigation. Source files live in `docs/`; generated output lives in `site/`. Keep credentials, generated output, environments, caches and private notes out of publication inputs.
 
 ## Keep documentation current
 

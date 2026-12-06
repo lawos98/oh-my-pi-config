@@ -8,7 +8,7 @@ models:
   luna:
     modelRoles:
       default: "openai-codex/gpt-6-luna:auto"
-      plan: "openai-codex/gpt-6-luna:max"
+      plan: "openai-codex/gpt-6-luna:high"
       slow: "openai-codex/gpt-6-luna:max"
       task: "openai-codex/gpt-6-luna:high"
       designer: "openai-codex/gpt-6-luna:high"
@@ -20,7 +20,7 @@ models:
   luna-github:
     modelRoles:
       default: "github-copilot/gpt-6-luna:auto"
-      plan: "github-copilot/gpt-6-luna:max"
+      plan: "github-copilot/gpt-6-luna:high"
       slow: "github-copilot/gpt-6-luna:max"
       task: "github-copilot/gpt-6-luna:high"
       designer: "github-copilot/gpt-6-luna:high"
@@ -182,7 +182,6 @@ types:
       - writing-for-agents
     commands:
       - pr-comments
-      - simplify-code
 
   frontend:
     mcpServers:
@@ -201,7 +200,6 @@ types:
       - design-taste-frontend
       - frontend-testing-debugging
       - impeccable
-      - ui-ux-pro-max
       - shadcn
       - api-design
       - api-robustness
@@ -221,7 +219,6 @@ types:
       - resolving-merge-conflicts
     commands:
       - pr-comments
-      - simplify-code
 
   ux:
     mcpServers:
@@ -264,6 +261,7 @@ types:
       - gitnexus
     skills:
       - web-research
+      - research-writing
       - code-research
       - reverse-engineering
       - media-knowledge
@@ -280,6 +278,7 @@ types:
       - skill-creator
       - impeccable
       - external-supply-chain-review
-    commands: []
+    commands:
+      - research-report
 
 

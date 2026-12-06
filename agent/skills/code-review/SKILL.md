@@ -25,7 +25,7 @@ Produce technical, actionable review output. Never rubber-stamp.
 
 Review is read-only unless the user also requests implementation. Inspect relevant callers, contracts and configuration; use LSP references when available. Findings require exact evidence, a reachable consequence and a smallest defensible correction. A review with no actionable findings is valid.
 
-Follow RULES.md's execution policy: use existing evidence, distinguish unrun checks, and do not start a test/build/lint sweep. Any authorized narrow check is shared across the change; its failure stops validation and automatic repair. Use one coherent end-of-change review, not repeated persona/model-verifier loops.
+Follow RULES.md's execution policy for checks and failure handling. Use existing evidence, distinguish unrun checks and do not start a test/build/lint sweep. Use one coherent end-of-change review, not repeated persona/model-verifier loops.
 
 ### Review Checklist
 
@@ -35,6 +35,7 @@ Follow RULES.md's execution policy: use existing evidence, distinguish unrun che
 - Does it match the plan?
 - What actual test/build results are available, and which checks remain unrun or uncertain?
 - Are edge cases handled?
+- For a changed public contract, compare the affected consumer, its observable regression test, and the canonical documentation or generated specification. Flag drift only when it changes what a supported consumer can rely on.
 
 #### Code Quality
 

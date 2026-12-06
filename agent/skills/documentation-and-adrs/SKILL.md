@@ -24,6 +24,8 @@ Document information that future engineers cannot cheaply reconstruct from code,
 
 Match the repository's existing location, format, naming, and level of detail. Read nearby documents and the code they describe before editing. Never introduce a second documentation convention.
 
+Give each page one primary reader task: learning through an example, completing a task, looking up a contract, or understanding a decision. Split a page only when these needs compete. For procedures, state the starting conditions and observable success.
+
 For substantial documentation, read [AUTHORING.md](./AUTHORING.md). Use layered, thorough explanations: orientation first, then complete relevant contracts, mechanisms, failure cases, examples, and evidence. A small correction does not require a handbook. For a portal use `service-documentation`; for agent-facing rules use `writing-for-agents` with `skill-creator` when changing skills.
 
 For generating or synchronizing current-system docs from code, read [SOURCE-TO-DOCS.md](./SOURCE-TO-DOCS.md): source-backed page catalogues, vertical-path discovery, review baselines and dependent-page/visual updates. `/developer-docs` provides create, update, regenerate, improve and read-only audit modes. This is not a new wiki runtime or a specification inferred from implementation.
@@ -55,6 +57,7 @@ If the repository has no ADR convention, use [ADR-FORMAT.md](./ADR-FORMAT.md).
 - Include commands only when they are part of a maintained user or operator workflow.
 - Make prerequisites, destructive steps, rollback, and verification explicit in runbooks.
 - Keep examples executable or clearly illustrative; remove stale examples rather than preserving them as history.
+- Label behavior that differs between supported releases. Publish parallel documentation versions only when readers actually operate multiple distinct supported contracts.
 - Update affected explanations, examples, navigation, and dependent visuals with the relevant permanent behavior or public contract change. Use invoked audits for broader drift review; do not add background automation or CI as an authoring side effect.
 - Do not document obvious code or throwaway prototypes as durable system behavior. Clearly label requested specifications and proposals rather than presenting intended behavior as implemented.
 

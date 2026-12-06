@@ -37,7 +37,7 @@ jobs:
           python -m venv .venv
           .venv/bin/python -m pip install --disable-pip-version-check --require-hashes --only-binary=:all: -r requirements.lock
       - name: Build static documentation
-        run: .venv/bin/zensical build
+        run: .venv/bin/zensical build --strict
       - name: Upload only generated site
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:

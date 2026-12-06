@@ -19,9 +19,11 @@ This skill enables an AI agent to systematically generate, run, and evaluate tes
 
 3. Write deterministic, isolated tests using the repository's framework and conventions. Assert observable results, not private wiring, copied values, or mock echoes.
 
+   For a changed integration boundary, separate what a consumer relies on from internal business behavior. Assert the smallest observable contract in the existing harness and use a functional test for state changes the consumer cannot observe there. Add contract tooling only if teams need independent producer and consumer verification.
+
 4. Follow RULES.md's review and execution policy. When a check is warranted and permitted, select one narrow repository-configured invocation covering the change. Do not automatically run a suite and then rerun it for coverage.
 
-5. Use existing coverage evidence when relevant. If coverage measurement is explicitly requested, account for it in the permitted invocation rather than adding an automatic second run. A failure stops validation and automatic repair under the global policy.
+5. Use existing coverage evidence when relevant. If coverage measurement is explicitly requested, account for it in the permitted invocation. Follow the active execution policy for handling any failure.
 
 6. Report tests added or updated, the exact check and result if run, and remaining gaps. Do not introduce production refactoring, CI changes, or broader testing work without task scope.
 

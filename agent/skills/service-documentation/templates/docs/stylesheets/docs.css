@@ -1,0 +1,33 @@
+/* Keep prose readable without narrowing code blocks, tables or media. */
+.md-typeset > :is(p, ul, ol) {
+  max-inline-size: 72ch;
+  line-height: 1.65;
+}
+
+.md-typeset a:not(.headerlink):not(.md-button) {
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.18em;
+}
+
+.md-typeset a:not(.headerlink):not(.md-button):hover {
+  text-decoration-thickness: 0.13em;
+}
+
+.md-typeset :is(a, button, summary):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .md-typeset a:not(.headerlink):not(.md-button) {
+    transition: text-decoration-thickness 120ms ease-out;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .grid.cards > ul > li {
+    transition: none;
+    transform: none;
+  }
+}

@@ -307,6 +307,11 @@ fun Application.module() {
 }
 ```
 
+## Verify coroutine behavior deterministically
+
+- When the project already uses coroutine test scheduling, share one scheduler across test-controlled dispatchers. Advance virtual time only where timing matters; work on real dispatchers is not controlled by the test scheduler.
+- Coordinate at the relevant cancellation, retry or backpressure boundary instead of sleeping. Assert observable outcomes and, when relevant, the absence of a later side effect. Complete or cancel owned collectors in teardown.
+
 ## 7. Anti-Patterns
 
 | Anti-Pattern | Problem | Fix |

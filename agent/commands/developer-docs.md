@@ -42,13 +42,15 @@ Read `simple-english` for technical prose. Preserve the repository's language an
 
 Keep one authoritative explanation per concept and link to it. Preserve useful rationale, stable URLs/anchors and ownership. Correct stale examples and navigation together. Source-link consequential behavior to repository-relative paths and symbols, or immutable permalinks when the remote and revision are known. Never invent line references, performance figures or guarantees. Record source revision/review date using the repository's existing convention; label unverified behavior and unknowns.
 
+Give each page a primary reader task. Reuse an existing canonical example or fixture. Use maintained local checks or browser preview rather than adding ad hoc network commands.
+
 ## ADR authoring
 
 When the requested scope includes creating, updating, reformatting or showing an ADR, read the shared [ADR authoring style](../../docs/ADR-AUTHORING.md) together with `documentation-and-adrs`. It owns this user's default section order and full `=== "A · Label"` option tabs: mechanism, numbered **How It May Work**, concrete code/configuration/database examples as relevant, **Example**, and `!!! success "Positive"` / `!!! failure "Negative"` callouts. An overview table does not replace these bodies. Preserve accepted decisions and detailed rejected alternatives; pending/team proposals have no selected option. Do not compress tabs away during visual/prose improvements or copy service-specific rules into unrelated ADRs. Other documentation keeps its own appropriate structure.
 
 ## Use the existing documentation stack selectively
 
-For a maintained site or a new documentation portal, read `service-documentation` and follow its authoring reference, dependency provenance, media delivery and publication boundaries. Preserve an adequate existing renderer. Default a new portal to Zensical; do not migrate a README-only project merely to rewrite its README.
+For an existing site or new portal, follow `service-documentation`. Generate a project-specific `zensical.toml` and copy the local stylesheet and preview script for a new portal. Preserve existing configuration and renderers unless migration is explicitly approved. Do not create a site merely to update a README.
 
 Use native Mermaid/SVG for ordinary small inline explanations. For new handbook process/architecture diagrams, follow `service-documentation` and default to `archify` unless the repository has another convention. Apply the HTML-site diagram contract below to documentation pages and ADRs with interactive diagrams. Handbook animation/video requires an explicit request; when requested use `hyperframes` for video or `archify` for trace motion. Follow the service-documentation rule keeping adapter-generated same-stem Markdown fragments outside the site source tree. Use browser screenshots only for authorized local/demo surfaces; use Impeccable for substantial portal UI/accessibility work. Select only relevant tools: do not load every plugin, run Arena, install another renderer or generate decorative media merely because it is available.
 

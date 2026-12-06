@@ -5,13 +5,39 @@ docs_dir = "docs"
 site_dir = "site"
 use_directory_urls = false
 dev_addr = "127.0.0.1:8000"
+extra_css = ["stylesheets/docs.css"]
 nav = [
   { "Workflow" = "index.md" },
   { "Diagrams and video" = "media.md" },
   { "API references" = "api.md" },
 ]
 
+# Native Zensical compatibility: GitHub alerts without replacing Markdown defaults.
+[project.plugins.gh-admonitions]
+
 [project.theme]
 font = false
-# Full page navigation keeps embedded HTML initialization predictable.
-features = []
+# Keep full page loads for embedded diagrams and video.
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.top",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Follow system appearance"

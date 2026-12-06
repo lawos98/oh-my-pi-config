@@ -27,7 +27,7 @@ skills:
   enabled: true
   enableSkillCommands: true
 providers:
-  autoThinkingMaxEffort: xhigh
+  autoThinkingMaxEffort: high
 modelRoles:
   default: github-copilot/gpt-6-luna:auto
   smol: github-copilot/gpt-6-luna:off

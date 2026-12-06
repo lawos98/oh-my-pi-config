@@ -42,7 +42,7 @@ After implementation is authorized, complete the selected slice end to end. Pres
 
 Before deleting the old path, identify evidence that each known consumer has moved and that old readers/writers are no longer required. Report unknown external or live usage instead of assuming it is zero. Remove obsolete code, configuration, tests and notices made unnecessary by the cutover; retain genuine safety/history records required by repository policy.
 
-Choose verification proportionally under the active execution policy. Do not run a test/build/format sweep after every consumer or phase. A failed authorized check stops validation and automatic repair; report its exact command and actual result. Distinguish plans, edits, static evidence, runtime observations and checks not run.
+Follow the active execution policy for verification and failure handling. Do not run a test/build/format sweep after every consumer or phase. Report the exact command and result. Distinguish plans, edits, static evidence, runtime observations and checks not run.
 
 ## Completion
 

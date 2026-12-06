@@ -29,7 +29,7 @@
 /agent/commands/*
 !/agent/commands/pr-review.md
 !/agent/commands/pr-comments.md
-!/agent/commands/simplify-code.md
+!/agent/commands/research-report.md
 !/agent/commands/learn.md
 !/agent/commands/developer-docs.md
 !/agent/commands/arena.md

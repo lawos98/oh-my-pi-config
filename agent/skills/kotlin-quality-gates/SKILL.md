@@ -33,7 +33,7 @@ globs:
 - Never add `@Suppress`, detekt exclusions, baseline entries, `// ktlint-disable`, or Gradle ignore rules merely to make generated code pass.
 - Never use `@Suppress("UNCHECKED_CAST")` or unchecked casts.
 - When a rule conflicts with an external constraint, explain the constraint and request approval before changing quality configuration.
-- Prefer precise source edits that follow repository style. Never run `ktlintFormat` or other formatters unless explicitly requested; protect unrelated user work. A failed check stops automatic repair, including source and test edits.
+- Prefer precise source edits that follow repository style. Never run `ktlintFormat` or other formatters unless explicitly requested; protect unrelated user work.
 
 ## Review and execution workflow
 
@@ -41,8 +41,13 @@ The global `RULES.md` execution policy applies to this skill and every subagent;
 
 1. Discover actual task names from repository Gradle configuration, not exploratory `tasks` commands.
 2. Add or update meaningful tests when warranted. Use available LSP diagnostics as non-command feedback, and perform one end-of-change correctness self-review before any optional check. Do not run per-edit architecture reviews, automatic second reviews, or replacement model-verifier loops; small changes require no reviewer-model call.
-3. For small, localized, low-risk changes, skip test, build, lint, and format runs unless requested. For larger or riskier work, choose at most one narrow relevant check invocation for the entire change, coordinated with the main agent. Do not bundle ktlint, detekt, and tests or escalate to broader suites.
-4. Any test, build, lint, or format failure stops further validation and automatic repair, including LSP- or review-driven remediation. Report the exact command and concise actual failure, then await the user's next prompt; do not retry, fix tests, or substitute another check.
-5. Report changes applied, tests added or updated, and tests not run or actual check outcomes separately. Identify missing tasks and unrun checks; never equate edits with verified correctness, claim unrun tests passed, or treat formatting as proof.
+3. Choose whether and what to run under the active execution policy. If a check fails, use that same policy for any repair and recheck; do not substitute a different check.
+4. Report changes applied, tests added or updated, and tests not run or actual check outcomes separately. Identify missing tasks and unrun checks; never equate edits with verified correctness, claim unrun checks passed, or treat formatting as proof.
+
+## Prove Spring or Ktor behavior
+
+- Prefer one existing integration test or isolated local harness scenario that exercises the real request boundary. For validation changes, assert the error response and absence of writes or events; verify the accepted path where it is affected.
+- When authorized to verify a running service, use its documented launch, readiness, fixture and teardown steps. Record the request, response and relevant state change; redact secrets. Use test data, never production, and clean up only resources started for the run.
+- For recurring architecture violations, prefer one repository-owned check of the actual dependency boundary over another prompt instruction. Use existing tooling first; do not add dependencies without approval.
 
 Never weaken tests, add suppressions or baseline entries, or change configuration to hide failures.
