@@ -1,7 +1,7 @@
 {
   "plugins": {
-    "@dietrichgebert/ponytail": {
-      "version": "4.9.0",
+    "@krtclcdy/tersio": {
+      "version": "2.25.30",
       "enabledFeatures": null,
       "enabled": true
     },

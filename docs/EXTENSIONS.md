@@ -6,25 +6,15 @@ A quick guide to what this export selects and how to ask for it. This is not an 
 
 ## Configured plugins
 
-These are all three entries in the [plugin registry](../plugins/omp-plugins.lock.json). Only Ponytail is a direct dependency in [package.json](../plugins/package.json).
+These are all three entries in the [plugin registry](../plugins/omp-plugins.lock.json). Only Tersio is a direct dependency in [package.json](../plugins/package.json).
 
-- **Ponytail (`@dietrichgebert/ponytail`)** — Minimal implementation and over-engineering review guidance. Ask: “Implement this with existing libraries” or “Review this diff for needless complexity.” Requires the installed package and visible skills. The portable preference snapshot sets default mode to off but is not loaded automatically. Mode off does not remove skills or their triggers. Safety and requested completeness still apply. [Setup](../plugins/README.md).
+- **Tersio (`@krtclcdy/tersio`)** — Usage tracking, Caveman reply style, RTK output compression, and bundled Ponytail guidance. Run `/tersio` to see active modes. [Setup](../plugins/README.md).
 - **Context7 (`context7`)** — Current library documentation through MCP. Ask: “Check the current Spring Boot documentation for this API.” The agent resolves the library before querying its docs. Requires a working connection. Queries leave the machine, so exclude secrets and unnecessary proprietary text. [Setup](PACKAGES.md#host-and-plugins).
 - **GitHub (`github`)** — Repository, issue, and pull-request operations through MCP. Ask: “Read this PR and summarize its review comments.” Requires transport-specific authentication and repository permissions. Native GitHub tools are a separate access path. Publishing or changing remote state needs authorization. [Setup](PACKAGES.md#host-and-plugins).
 
 ### Ponytail controls
 
-The installed source used to prepare this guide documents `/ponytail [lite|full|ultra|off]`. For example, `/ponytail lite` selects lighter guidance. Command visibility depends on the host and role filters, so natural-language requests are the safest starting point.
-
-The package also documents these controls, which are not guaranteed to appear in every launcher role:
-
-- `/ponytail-review [target]` — Review a diff or target for over-engineering.
-- `/ponytail-audit [target]` — Audit a broader target for simplification opportunities.
-- `/ponytail-debt` — Collect `ponytail:` shortcut comments into a report.
-- `/ponytail-gain` — Show upstream benchmark results, not measured savings for your repository.
-- `/ponytail-help` — Show the package reference.
-
-The launcher globally selects `ponytail` and `ponytail-review`, not all six skills. See the pinned source linked in [Packages](PACKAGES.md#host-and-plugins) for the package's `after-install.md` and skill instructions. This export does not include installed package files.
+The launcher selects `ponytail` and `ponytail-review` from Tersio. See the [skill catalog](SKILLS.md#plugin-owned-ponytail-skills) for the other bundled skills. Use `/ponytail off` to disable the mode without removing the skills.
 
 ## Local extensions
 

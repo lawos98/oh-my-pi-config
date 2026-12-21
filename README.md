@@ -7,8 +7,8 @@ commands, skills, and pinned plugin metadata. This is configuration, not an OMP 
 ohMyPi -model=astra -type=research
 ```
 
-Models: `luna`, `astra`, `sol`, their `-github` variants, and `f2p`. Profiles:
-`backend`, `frontend`, `ux`, `pm`, `research`. Each model preset keeps all configured
+Models: `luna`, `astra`, `sol`, `terra`, their `-github` variants, and `f2p`. Profiles:
+`backend`, `frontend`, `ux`, `pm`, `research`, and `allegro` (Allegro only). Each model preset keeps all configured
 roles on that model, including lightweight subagents. Explicit model overrides win.
 
 ## Start here
@@ -28,7 +28,7 @@ Find available workflows in the [quick reference](docs/README.md):
 | [bin](bin/README.md) | The `ohMyPi` launcher and its prerequisites |
 | [profiles](profiles/README.md) | Model choices and per-profile skill, command, and MCP allowlists |
 | [agent](agent/README.md) | Native settings and shared engineering rules |
-| [commands](docs/COMMANDS.md) | Seven named workflows such as PR review, task context, and developer documentation |
+| [commands](docs/COMMANDS.md) | Six named workflows including PR review and developer documentation |
 | [skills](agent/skills/README.md) | Task-specific guidance and supporting references |
 | [plugins](plugins/README.md) | Plugin versions, source pins, and preference files |
 | [packages](docs/PACKAGES.md) | Optional runtimes and external integrations |

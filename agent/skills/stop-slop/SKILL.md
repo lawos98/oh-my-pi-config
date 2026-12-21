@@ -1,6 +1,6 @@
 ---
 name: stop-slop
-description: Use when drafting or editing prose, including technical explanations, reports, emails, and documentation, to make it direct and natural or remove formulaic AI-like phrasing. Also use for requests such as “remove AI slop,” “make this less AI-sounding,” or “cut filler.” Use humanizer for explicitly named humanizer or naturalize-documentation requests; use simple-english for technical explanations requested in plain English.
+description: Use for anti-slop and prose cleanup, including requests such as “remove AI slop,” “make this less AI-sounding,” or “cut filler.” For general clear, engaging writing use clear-writing; use humanizer for explicitly named humanizer or naturalize-documentation requests, and simple-english for technical prose within its scope.
 license: MIT
 metadata:
   source: https://github.com/hardikpandya/stop-slop
@@ -37,4 +37,4 @@ No word or punctuation pattern is a blanket ban. In particular, do not remove ad
 3. Compare the result with the source. Confirm that every claim, quantity, qualification, warning, uncertainty, identifier, quote, and link remains intact, and that protected content is unchanged.
 4. Return the requested artifact in the requested form. Do not add a score, checklist, or process commentary unless asked.
 
-Use this as the principal prose-editing skill for ordinary anti-slop and drafting requests. Do not stack it with a second full rewrite from `humanizer`; use `humanizer` instead when the user explicitly names it or asks to humanize/naturalize existing documentation. Use `simple-english` when the request is to explain technical material in plain English.
+Use this as the principal prose-editing skill for ordinary anti-slop and prose cleanup. `clear-writing` sets the general reader-facing style; do not add a second rewrite pass. Use `humanizer` instead when the user explicitly names it or asks to humanize/naturalize existing documentation. Use `simple-english` for plain-English technical prose within its scope.

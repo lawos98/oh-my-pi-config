@@ -1,7 +1,7 @@
 # Commands quick reference
 
 Run these inside an OMP conversation opened from the repository you want to work on.
-The seven custom workflows below are defined in `agent/commands/`. They are agent
+The six custom workflows below are defined in `agent/commands/`. They are agent
 instructions, not shell commands or permission sandboxes.
 
 | Command | What it does | Example | Profiles |
@@ -10,9 +10,8 @@ instructions, not shell commands or permission sandboxes.
 | [learn](../agent/commands/learn.md) | Extracts verified lessons from this conversation; asks before saving memory or a reusable skill. | `/learn request validation` | All |
 | [developer-docs](../agent/commands/developer-docs.md) | Creates, updates, regenerates or improves source-backed docs and their visuals. `audit` reports gaps without edits. | `/developer-docs regenerate onboarding journeys` | All |
 | [arena](../agent/commands/arena.md) | Compares approaches, then follows the chosen available command's workflow once. | `/arena developer-docs explain the request flow` | All |
-| [pr-comments](../agent/commands/pr-comments.md) | Reads all PR comments, writes `PR_COMMENTS.md`, and applies supported fixes locally. Does not reply on GitHub. | `/pr-comments 42` | Backend, frontend |
+| [pr-comments](../agent/commands/pr-comments.md) | Reads all PR comments, writes `PR_COMMENTS.md`, and applies supported fixes locally. Does not reply on GitHub. | `/pr-comments 42` | All |
 | `research-report` | Saves cited findings locally without editing the research subject. | `/research-report compare deployment options` | Research |
-| [task-context](../agent/commands/task-context.md) | Saves requirements, decisions, acknowledged trade-offs, evidence, full links, paths and pending work in `<TICKET>-CONTEXT.md` at the repository root. | `/task-context` or `/task-context PROJ-123 focus on the pending API design` | All |
 
 ## Arguments and limits
 
@@ -42,21 +41,13 @@ instructions, not shell commands or permission sandboxes.
 - `/learn`: does not automatically select newly created skills in launcher profiles.
 - `/research-report`: omit the argument to save findings from the active conversation or supply a topic and optional output path. By default in a repository it writes `research/<topic-slug>.md`. It does not publish or silently overwrite reports.
 - For local simplification, ask to simplify the target without changing behavior or use the `simplify` skill.
-- `/task-context [JIRA-TICKET] [additional task context]`: an explicit ticket overrides
-  a ticket detected in the current branch. Missing or ambiguous tickets require a
-  decision; directory names are not used as ticket evidence. Refreshes an existing
-  note for the same task while preserving useful manual notes and decision history.
-  Captures actual verification results without rerunning checks. In a new session,
-  attach the generated file or ask the LLM to read its absolute path and verify it
-  against the current checkout before continuing. Saving context does not authorize
-  pending edits, Git mutations, production access or retries of failed checks.
 
 GitHub PR modes require authenticated GitHub access. Local `/pr-review` does not.
 Use trusted repositories; project instructions and remote comments can affect context.
 
 ## Other command owners
 
-Ponytail commands belong to its plugin; see [extensions](EXTENSIONS.md).
+Tersio provides the Ponytail commands; see [extensions](EXTENSIONS.md).
 Skills are selected through natural language or supported native skill invocation;
 see [the skill catalog](SKILLS.md). Native OMP commands are version-dependent and
 are not redefined by this setup. Use the running session's command completion for

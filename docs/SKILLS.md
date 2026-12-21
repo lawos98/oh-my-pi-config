@@ -4,7 +4,7 @@ Describe the result you need in normal language. OMP uses the available skill de
 You can also name a skill explicitly. When native skill commands are enabled, use `/skill:<name>`, such as `/skill:grill-me`.
 `grill-me` is user-invoked, not an automatic interview mode.
 
-This catalog lists 67 maintained definitions under `agent/skills`, plus six package-owned Ponytail skills below.
+This catalog lists maintained definitions under `agent/skills`, plus six package-owned Ponytail skills below.
 Names come from frontmatter, not directory names. The links account for the different shadcn, Supabase, and Taste directory names.
 
 A catalog entry does not guarantee availability in your session. Launcher profile allowlists can hide skills.
@@ -102,6 +102,7 @@ Examples request a workflow; they do not bypass approval, execution, privacy, or
 | [service-documentation](../agent/skills/service-documentation/SKILL.md) | Build local-first Zensical service documentation sites. | “Create a source-backed service documentation portal.” |
 | [archify](../agent/skills/archify/SKILL.md) | Create requested interactive diagrams or default new-handbook diagrams. | “Make this architecture explorable.” |
 | [hyperframes](../agent/skills/hyperframes/SKILL.md) | Render authorized local video; handbook video requires an explicit request. | “Use HyperFrames to explain this request lifecycle.” |
+| [clear-writing](../agent/skills/clear-writing/SKILL.md) | Make reader-facing prose clear and direct. | “Make this explanation easier to follow.” |
 | [simple-english](../agent/skills/simple-english/SKILL.md) | Write clear, non-normative technical prose. | “Rewrite this runbook in simple English.” |
 | [stop-slop](../agent/skills/stop-slop/SKILL.md) | Remove filler and formulaic prose without changing facts. | “Remove filler from this explanation.” |
 | [humanizer](../agent/skills/humanizer/SKILL.md) | Humanize existing documentation only on explicit request. | “Humanize this documentation without changing its facts.” |
@@ -119,12 +120,11 @@ For source-driven documentation, `documentation-and-adrs` includes [layered auth
 | [i-have-adhd](../agent/skills/i-have-adhd/SKILL.md) | Keep replies answer-first, focused, and easy to follow. | “Explain this one step at a time.” |
 | [caveman](../agent/skills/caveman/SKILL.md) | Compress wording while retaining technical substance. | “Use caveman mode for this explanation.” |
 | [grill-me](../agent/skills/grill-me/SKILL.md) | Guide an explicit interview one decision at a time. | “Use grill-me to help me choose a design.” |
-| [session-handoff](../agent/skills/session-handoff/SKILL.md) | Save or resume portable working context on request. | “Save where we are so I can resume tomorrow.” |
 | [lesson-learned](../agent/skills/lesson-learned/SKILL.md) | Extract lessons supported by the current work. | “What did we learn from this fix?” |
 
 ## Plugin-owned Ponytail skills
 
-These definitions belong to `@dietrichgebert/ponytail` 4.9.0, not `agent/skills`.
+These definitions belong to `@krtclcdy/tersio` 2.25.30, not `agent/skills`.
 Links point to the pinned package source. See [Packages](PACKAGES.md) for installation and mode details.
 Skill selection and the plugin’s persistent mode are separate controls.
 
@@ -132,8 +132,8 @@ Skill selection and the plugin’s persistent mode are separate controls.
 
 | Skill | Purpose | Example request |
 | --- | --- | --- |
-| [ponytail](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail/SKILL.md) | Prefer the smallest implementation that meets the requirements. | “Use Ponytail for the simplest complete implementation.” |
-| [ponytail-review](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail-review/SKILL.md) | Review a diff for unnecessary complexity, not general correctness. | “Review this diff for over-engineering.” |
+| [ponytail](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail/SKILL.md) | Prefer the smallest implementation that meets the requirements. | “Use Ponytail for the simplest complete implementation.” |
+| [ponytail-review](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail-review/SKILL.md) | Review a diff for unnecessary complexity, not general correctness. | “Review this diff for over-engineering.” |
 
 ### Defined by the package, not selected by launcher profiles
 
@@ -141,9 +141,27 @@ These require a session that exposes the package skill; the normal launcher allo
 
 | Skill | Purpose | Example request |
 | --- | --- | --- |
-| [ponytail-audit](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail-audit/SKILL.md) | Find unnecessary complexity across a repository. | “Use Ponytail to audit this repository for over-engineering.” |
-| [ponytail-debt](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail-debt/SKILL.md) | Report existing ponytail comment markers as a debt ledger. | “Show the Ponytail debt markers in this repository.” |
-| [ponytail-gain](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail-gain/SKILL.md) | Display package benchmark figures, not repository-specific savings. | “Show Ponytail’s benchmark scoreboard.” |
-| [ponytail-help](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail-help/SKILL.md) | Explain the package’s modes and skills. | “Show Ponytail help.” |
+| [ponytail-audit](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail-audit/SKILL.md) | Find unnecessary complexity across a repository. | “Use Ponytail to audit this repository for over-engineering.” |
+| [ponytail-debt](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail-debt/SKILL.md) | Report existing ponytail comment markers as a debt ledger. | “Show the Ponytail debt markers in this repository.” |
+| [ponytail-gain](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail-gain/SKILL.md) | Display package benchmark figures, not repository-specific savings. | “Show Ponytail’s benchmark scoreboard.” |
+| [ponytail-help](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail-help/SKILL.md) | Explain the package’s modes and skills. | “Show Ponytail help.” |
 
 Package guidance can describe other hosts. Follow OMP’s current commands and safety rules rather than copying host-specific setup commands.
+
+## Allegro only
+
+Use `ohMyPi -type=allegro` for these skills. They require Allegro projects or authorized tooling. The profile inherits global commands and connections. Configure any additional MCP servers privately and add their names to `types.allegro.mcpServers` locally. Outside the launcher, metadata labels do not restrict discovery.
+
+- [allegro-observability](../agent/skills/allegro-observability/SKILL.md) — Investigate service errors, latency or traffic with Kibana, Trace Finder and VictoriaMetrics.
+- [bruteforce-observability](../agent/skills/bruteforce-observability/SKILL.md) — Investigate BRUTEFORCE payout delays, consumer lag and dashboard discrepancies.
+- [andamio-migration](../agent/skills/andamio-migration/SKILL.md) — Plan or perform an Andamio 9-to-10 or 10-to-11 Kotlin or Java service migration.
+- [cbs-admin-playbook](../agent/skills/cbs-admin-playbook/SKILL.md) — Build CBS admin screens, routes, stores and GraphQL interactions.
+- [cbs-api-contributor](../agent/skills/cbs-api-contributor/SKILL.md) — Change CBS API GraphQL schemas, resolvers, loaders or downstream clients.
+- [cbs-ui-packages-contributor](../agent/skills/cbs-ui-packages-contributor/SKILL.md) — Change shared CBS UI components, exports, stories or consumer migrations.
+- [jira-ticket-creator](../agent/skills/jira-ticket-creator/SKILL.md) — Draft BRUTEFORCE Jira tasks, bugs and epics for approval.
+- [kotlin-spring-hexagonal-service](../agent/skills/kotlin-spring-hexagonal-service/SKILL.md) — Implement Kotlin Spring services using Allegro hexagonal architecture, MongoDB and Kotest conventions.
+- [opbox](../agent/skills/opbox/SKILL.md) — Develop Opbox components, slots, parameters, analytics and previews.
+- [twg-jira-bruteforce](../agent/skills/twg-jira-bruteforce/SKILL.md) — Read or edit one BRUTEFORCE Jira issue via TWG, or publish an approved issue draft.
+- [tycho-yaml](../agent/skills/tycho-yaml/SKILL.md) — Create or review Tycho deployment manifests, probes and service-mesh access rules.
+- [use-dune](../agent/skills/use-dune/SKILL.md) — Choose or verify a component from @allegro/dune-components.
+- [use-metrum](../agent/skills/use-metrum/SKILL.md) — Maintain legacy @allegro/metrum-react-components interfaces.

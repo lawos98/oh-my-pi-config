@@ -7,7 +7,7 @@ This export contains configuration and skills, not a complete runtime installati
 | Component | Recorded source | Purpose |
 | --- | --- | --- |
 | [OMP](https://github.com/can1357/oh-my-pi) | `19.0.0` snapshot; install separately | Terminal agent, tools, sessions, plugin discovery, and native subagents |
-| [Ponytail](https://github.com/DietrichGebert/ponytail/tree/2ed6c52c9d7e5e56942508591085fd45dea277d3) | `4.9.0`, Git revision `2ed6c52c9d7e5e56942508591085fd45dea277d3` | Minimal implementation and over-engineering review skills |
+| [Tersio](https://github.com/KurutoDenzeru/tersio/tree/v2.25.30) | `@krtclcdy/tersio@2.25.30` | Token usage, output compression and bundled Ponytail skills |
 | [GitHub MCP definition](https://github.com/anthropics/claude-plugins-official/tree/ea10b213686c90bb1984b2016937310e05336cf3/external_plugins/github) | `0.0.0+ea10b213686c` | Repository, issue, and pull-request operations |
 | [Context7 MCP definition](https://github.com/anthropics/claude-plugins-official/tree/ea10b213686c90bb1984b2016937310e05336cf3/external_plugins/context7) | `0.0.0+ea10b213686c` | Current library documentation |
 
@@ -15,7 +15,7 @@ All three plugins are enabled in the portable lockfile. Enabled does not mean in
 
 The [reviewed catalog](../plugins/reviewed-sources/.omp-plugin/marketplace.json) pins GitHub and Context7 definitions to official marketplace commit `ea10b213686c90bb1984b2016937310e05336cf3`. It does not pin remote service implementations. Register this catalog through OMP before installing its entries.
 
-Ponytail is the sole owner of its skills. Its [preference snapshot](../plugins/ponytail.json) sets default mode to `off`, but does not remove skills from discovery. The snapshot is not loaded automatically. See [the plugin guide](../plugins/README.md) for configuration ownership.
+Use [Tersio instead of standalone Ponytail](../plugins/README.md) to avoid duplicate skills.
 
 ## Launcher and skills
 
