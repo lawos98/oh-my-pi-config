@@ -153,7 +153,7 @@ Package guidance can describe other hosts. Follow OMP’s current commands and s
 
 Use `ohMyPi -type=allegro` for these skills. They require Allegro projects or authorized tooling. The profile inherits global commands and connections. Configure any additional MCP servers privately and add their names to `types.allegro.mcpServers` locally. Outside the launcher, metadata labels do not restrict discovery.
 
-- [allegro-observability](../agent/skills/allegro-observability/SKILL.md) — Investigate service errors, latency or traffic with Cabana, Trace Finder and VictoriaMetrics.
+- [allegro-observability](../agent/skills/allegro-observability/SKILL.md) — Investigate service errors, latency or traffic with Kibana, Trace Finder and VictoriaMetrics.
 - [bruteforce-observability](../agent/skills/bruteforce-observability/SKILL.md) — Investigate BRUTEFORCE payout delays, consumer lag and dashboard discrepancies.
 - [andamio-migration](../agent/skills/andamio-migration/SKILL.md) — Plan or perform an Andamio 9-to-10 or 10-to-11 Kotlin or Java service migration.
 - [cbs-admin-playbook](../agent/skills/cbs-admin-playbook/SKILL.md) — Build CBS admin screens, routes, stores and GraphQL interactions.

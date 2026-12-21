@@ -1,12 +1,12 @@
 ---
 name: allegro-observability
-description: "Allegro only. Investigate service errors, latency or traffic with Cabana, Trace Finder and VictoriaMetrics."
+description: "Allegro only. Investigate service errors, latency or traffic with Kibana, Trace Finder and VictoriaMetrics."
 metadata:
   audience: Allegro
   applicability: Useful only at Allegro
 ---
 
-# Investigate service errors, latency or traffic with Cabana, Trace Finder and VictoriaMetrics
+# Investigate service errors, latency or traffic with Kibana, Trace Finder and VictoriaMetrics
 
 Establish the environment, service, time zone and incident window. Compare request rate, error ratio and latency against a matching healthy window. Aggregate histogram buckets before calculating percentiles.
 
