@@ -4,11 +4,11 @@ This repository contains adapted guidance from several external projects. It doe
 
 Keep the source references and license notices in each skill. This repository is public. The unresolved provenance concerns below predate this update; they are not a claim of redistribution clearance.
 
-## Ponytail
+## Tersio and bundled Ponytail
 
-The public snapshot no longer vendors standalone Ponytail skills. The pinned `@dietrichgebert/ponytail@4.9.0` package supplies its skills, commands, and extension at installation time.
+[Tersio 2.25.30](https://github.com/KurutoDenzeru/tersio/tree/v2.25.30) is an external MIT-licensed dependency. Copyright (c) 2026 KurutoDenzeru. It supplies the Ponytail skills instead of the standalone package.
 
-Source: <https://github.com/DietrichGebert/ponytail>
+Original Ponytail source: <https://github.com/DietrichGebert/ponytail>
 
 Copyright (c) 2026 DietrichGebert.
 

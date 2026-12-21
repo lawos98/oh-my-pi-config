@@ -4,7 +4,7 @@ Describe the result you need in normal language. OMP uses the available skill de
 You can also name a skill explicitly. When native skill commands are enabled, use `/skill:<name>`, such as `/skill:grill-me`.
 `grill-me` is user-invoked, not an automatic interview mode.
 
-This catalog lists 67 maintained definitions under `agent/skills`, plus six package-owned Ponytail skills below.
+This catalog lists maintained definitions under `agent/skills`, plus six package-owned Ponytail skills below.
 Names come from frontmatter, not directory names. The links account for the different shadcn, Supabase, and Taste directory names.
 
 A catalog entry does not guarantee availability in your session. Launcher profile allowlists can hide skills.
@@ -125,7 +125,7 @@ For source-driven documentation, `documentation-and-adrs` includes [layered auth
 
 ## Plugin-owned Ponytail skills
 
-These definitions belong to `@dietrichgebert/ponytail` 4.9.0, not `agent/skills`.
+These definitions belong to `@krtclcdy/tersio` 2.25.30, not `agent/skills`.
 Links point to the pinned package source. See [Packages](PACKAGES.md) for installation and mode details.
 Skill selection and the plugin’s persistent mode are separate controls.
 
@@ -133,8 +133,8 @@ Skill selection and the plugin’s persistent mode are separate controls.
 
 | Skill | Purpose | Example request |
 | --- | --- | --- |
-| [ponytail](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail/SKILL.md) | Prefer the smallest implementation that meets the requirements. | “Use Ponytail for the simplest complete implementation.” |
-| [ponytail-review](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail-review/SKILL.md) | Review a diff for unnecessary complexity, not general correctness. | “Review this diff for over-engineering.” |
+| [ponytail](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail/SKILL.md) | Prefer the smallest implementation that meets the requirements. | “Use Ponytail for the simplest complete implementation.” |
+| [ponytail-review](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail-review/SKILL.md) | Review a diff for unnecessary complexity, not general correctness. | “Review this diff for over-engineering.” |
 
 ### Defined by the package, not selected by launcher profiles
 
@@ -142,9 +142,9 @@ These require a session that exposes the package skill; the normal launcher allo
 
 | Skill | Purpose | Example request |
 | --- | --- | --- |
-| [ponytail-audit](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail-audit/SKILL.md) | Find unnecessary complexity across a repository. | “Use Ponytail to audit this repository for over-engineering.” |
-| [ponytail-debt](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail-debt/SKILL.md) | Report existing ponytail comment markers as a debt ledger. | “Show the Ponytail debt markers in this repository.” |
-| [ponytail-gain](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail-gain/SKILL.md) | Display package benchmark figures, not repository-specific savings. | “Show Ponytail’s benchmark scoreboard.” |
-| [ponytail-help](https://github.com/DietrichGebert/ponytail/blob/2ed6c52c9d7e5e56942508591085fd45dea277d3/skills/ponytail-help/SKILL.md) | Explain the package’s modes and skills. | “Show Ponytail help.” |
+| [ponytail-audit](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail-audit/SKILL.md) | Find unnecessary complexity across a repository. | “Use Ponytail to audit this repository for over-engineering.” |
+| [ponytail-debt](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail-debt/SKILL.md) | Report existing ponytail comment markers as a debt ledger. | “Show the Ponytail debt markers in this repository.” |
+| [ponytail-gain](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail-gain/SKILL.md) | Display package benchmark figures, not repository-specific savings. | “Show Ponytail’s benchmark scoreboard.” |
+| [ponytail-help](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail-help/SKILL.md) | Explain the package’s modes and skills. | “Show Ponytail help.” |
 
 Package guidance can describe other hosts. Follow OMP’s current commands and safety rules rather than copying host-specific setup commands.

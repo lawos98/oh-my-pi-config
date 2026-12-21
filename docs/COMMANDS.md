@@ -56,7 +56,7 @@ Use trusted repositories; project instructions and remote comments can affect co
 
 ## Other command owners
 
-Ponytail commands belong to its plugin; see [extensions](EXTENSIONS.md).
+Tersio provides the Ponytail commands; see [extensions](EXTENSIONS.md).
 Skills are selected through natural language or supported native skill invocation;
 see [the skill catalog](SKILLS.md). Native OMP commands are version-dependent and
 are not redefined by this setup. Use the running session's command completion for
