@@ -97,7 +97,7 @@ The following skills retain their source revisions and redistribution notices in
 |---|---|---|
 | `i-have-adhd` | ayghri/i-have-adhd, `723af7d9afaf43eb871dbcce6129e2bf80de90d5` | MIT |
 | `stop-slop` | hardikpandya/stop-slop, `8da1f030185bdfe8471220585162991eaeb970e9` | MIT |
-| `session-handoff`, `lesson-learned` | softaworks/agent-toolkit, `3027f20f3181758385a1bb8c022d4041dfb4de84` | MIT |
+| `lesson-learned` | softaworks/agent-toolkit, `3027f20f3181758385a1bb8c022d4041dfb4de84` | MIT |
 | `deprecation-and-migration` | addyosmani/agent-skills, `1401c8b8030e023baeebb31781a6653fe8e93026` | MIT |
 | `spec-to-code-compliance` | trailofbits/skills, `d1f1575cff97816e5cc08af66cd2506099c681d3` | CC BY-SA 4.0 |
 | `skill-creator` | anthropics/skills, `9d630808e4add0a7146de4af9384155d5dee350a` | Apache-2.0 |

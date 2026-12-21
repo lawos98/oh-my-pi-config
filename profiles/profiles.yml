@@ -144,7 +144,6 @@ global:
     - caveman
     - ponytail
     - ponytail-review
-    - session-handoff
     - lesson-learned
     - arena
     - archify
@@ -156,7 +155,6 @@ global:
     - learn
     - developer-docs
     - arena
-    - task-context
   mcpServers:
     - context7:context7
     - github:github

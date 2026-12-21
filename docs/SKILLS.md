@@ -120,7 +120,6 @@ For source-driven documentation, `documentation-and-adrs` includes [layered auth
 | [i-have-adhd](../agent/skills/i-have-adhd/SKILL.md) | Keep replies answer-first, focused, and easy to follow. | “Explain this one step at a time.” |
 | [caveman](../agent/skills/caveman/SKILL.md) | Compress wording while retaining technical substance. | “Use caveman mode for this explanation.” |
 | [grill-me](../agent/skills/grill-me/SKILL.md) | Guide an explicit interview one decision at a time. | “Use grill-me to help me choose a design.” |
-| [session-handoff](../agent/skills/session-handoff/SKILL.md) | Save or resume portable working context on request. | “Save where we are so I can resume tomorrow.” |
 | [lesson-learned](../agent/skills/lesson-learned/SKILL.md) | Extract lessons supported by the current work. | “What did we learn from this fix?” |
 
 ## Plugin-owned Ponytail skills

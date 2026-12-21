@@ -28,7 +28,7 @@ Find available workflows in the [quick reference](docs/README.md):
 | [bin](bin/README.md) | The `ohMyPi` launcher and its prerequisites |
 | [profiles](profiles/README.md) | Model choices and per-profile skill, command, and MCP allowlists |
 | [agent](agent/README.md) | Native settings and shared engineering rules |
-| [commands](docs/COMMANDS.md) | Seven named workflows such as PR review, task context, and developer documentation |
+| [commands](docs/COMMANDS.md) | Six named workflows including PR review and developer documentation |
 | [skills](agent/skills/README.md) | Task-specific guidance and supporting references |
 | [plugins](plugins/README.md) | Plugin versions, source pins, and preference files |
 | [packages](docs/PACKAGES.md) | Optional runtimes and external integrations |
