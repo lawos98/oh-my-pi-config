@@ -43,7 +43,7 @@ packages, without duplicate copies here.
 
 ## Public snapshot boundaries
 
-- Company-only `jira-ticket-creator` and `kotlin-spring-hexagonal-service` are excluded. Generic Kotlin guidance remains; links to unavailable company-specific guidance are removed.
+- [Allegro-only skills](../../docs/SKILLS.md#allegro-only) are public summaries, not internal runbooks. Keep private implementations separate.
 - The project-specific Penpot reference is excluded. The generic Penpot workflow and support assets remain.
 - Obsolete `diagnosing-bugs`, `frontend-app-builder`, `omp-setup-maintenance` and `stripe-best-practices` are removed to match the current source inventory.
 - General guidance formerly stored under `managed-skills` now lives here. React performance guidance is part of `react-best-practices`.

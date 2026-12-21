@@ -148,3 +148,21 @@ These require a session that exposes the package skill; the normal launcher allo
 | [ponytail-help](https://github.com/KurutoDenzeru/tersio/blob/v2.25.30/extensions/ponytail/skills/ponytail-help/SKILL.md) | Explain the package’s modes and skills. | “Show Ponytail help.” |
 
 Package guidance can describe other hosts. Follow OMP’s current commands and safety rules rather than copying host-specific setup commands.
+
+## Allegro only
+
+Use `ohMyPi -type=allegro` for these skills. They require Allegro projects or authorized tooling. The profile inherits global commands and connections. Configure any additional MCP servers privately and add their names to `types.allegro.mcpServers` locally. Outside the launcher, metadata labels do not restrict discovery.
+
+- [allegro-observability](../agent/skills/allegro-observability/SKILL.md) — Investigate service errors, latency or traffic with Cabana, Trace Finder and VictoriaMetrics.
+- [bruteforce-observability](../agent/skills/bruteforce-observability/SKILL.md) — Investigate BRUTEFORCE payout delays, consumer lag and dashboard discrepancies.
+- [andamio-migration](../agent/skills/andamio-migration/SKILL.md) — Plan or perform an Andamio 9-to-10 or 10-to-11 Kotlin or Java service migration.
+- [cbs-admin-playbook](../agent/skills/cbs-admin-playbook/SKILL.md) — Build CBS admin screens, routes, stores and GraphQL interactions.
+- [cbs-api-contributor](../agent/skills/cbs-api-contributor/SKILL.md) — Change CBS API GraphQL schemas, resolvers, loaders or downstream clients.
+- [cbs-ui-packages-contributor](../agent/skills/cbs-ui-packages-contributor/SKILL.md) — Change shared CBS UI components, exports, stories or consumer migrations.
+- [jira-ticket-creator](../agent/skills/jira-ticket-creator/SKILL.md) — Draft BRUTEFORCE Jira tasks, bugs and epics for approval.
+- [kotlin-spring-hexagonal-service](../agent/skills/kotlin-spring-hexagonal-service/SKILL.md) — Implement Kotlin Spring services using Allegro hexagonal architecture, MongoDB and Kotest conventions.
+- [opbox](../agent/skills/opbox/SKILL.md) — Develop Opbox components, slots, parameters, analytics and previews.
+- [twg-jira-bruteforce](../agent/skills/twg-jira-bruteforce/SKILL.md) — Read or edit one BRUTEFORCE Jira issue via TWG, or publish an approved issue draft.
+- [tycho-yaml](../agent/skills/tycho-yaml/SKILL.md) — Create or review Tycho deployment manifests, probes and service-mesh access rules.
+- [use-dune](../agent/skills/use-dune/SKILL.md) — Choose or verify a component from @allegro/dune-components.
+- [use-metrum](../agent/skills/use-metrum/SKILL.md) — Maintain legacy @allegro/metrum-react-components interfaces.

@@ -48,6 +48,7 @@ ohMyPi -model=astra-github -type=research
 | `ux` | Product design, accessibility, and design tooling |
 | `pm` | Requirements, customer evidence, and economics |
 | `research` | Cited research, technical documentation, specifications, ADRs, handbook design, media analysis, and authorized reverse engineering |
+| `allegro` | Allegro only: [specialized workflows](../docs/SKILLS.md#allegro-only) with locally configured access |
 
 Each type receives `global.skills`, `global.commands`, and `global.mcpServers`,
 then adds its own lists. Duplicate names are removed. Model and type are independent.

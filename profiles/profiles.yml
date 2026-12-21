@@ -303,4 +303,21 @@ types:
     commands:
       - research-report
 
-
+  # Useful only at Allegro. Connections and credentials stay local.
+  allegro:
+    mcpServers: []
+    commands: []
+    skills:
+      - allegro-observability
+      - bruteforce-observability
+      - andamio-migration
+      - cbs-admin-playbook
+      - cbs-api-contributor
+      - cbs-ui-packages-contributor
+      - jira-ticket-creator
+      - kotlin-spring-hexagonal-service
+      - opbox
+      - twg-jira-bruteforce
+      - tycho-yaml
+      - use-dune
+      - use-metrum

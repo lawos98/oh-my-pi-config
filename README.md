@@ -8,7 +8,7 @@ ohMyPi -model=astra -type=research
 ```
 
 Models: `luna`, `astra`, `sol`, `terra`, their `-github` variants, and `f2p`. Profiles:
-`backend`, `frontend`, `ux`, `pm`, `research`. Each model preset keeps all configured
+`backend`, `frontend`, `ux`, `pm`, `research`, and `allegro` (Allegro only). Each model preset keeps all configured
 roles on that model, including lightweight subagents. Explicit model overrides win.
 
 ## Start here

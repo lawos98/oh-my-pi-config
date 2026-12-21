@@ -18,7 +18,7 @@ From your project directory:
 ohMyPi -model=luna -type=backend
 ```
 
-Choose `backend`, `frontend`, `ux`, `pm`, or `research`. Model choices are `luna`,
+Choose `backend`, `frontend`, `ux`, `pm`, `research`, or `allegro` (Allegro only). Model choices are `luna`,
 `astra`, `sol`, `terra`, and `f2p`. Omit options to use the configured defaults.
 
 To inspect the selected catalog without model requests or MCP connections:
