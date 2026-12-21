@@ -5,7 +5,7 @@ description: "Use for writing or rewriting non-normative technical documentation
 
 # Simple English for Technical Prose
 
-Write clear technical prose with a pragmatic subset of ASD-STE100 Simplified Technical English.
+Write clear technical prose with a pragmatic subset of ASD-STE100 Simplified Technical English. Use `clear-writing` for the general reader-facing style; this skill adds guidance specific to technical prose.
 
 ## Scope
 
@@ -46,14 +46,12 @@ Do not mix instructions and explanations in one list.
 2. Use active voice unless the actor is unknown and the passage is descriptive.
 3. Use one term for one concept throughout the document. Do not rotate synonyms.
 4. Use complete grammar. Keep articles and the word "that" when they prevent ambiguity.
-5. Avoid contractions, semicolons, present-perfect constructions, decorative clauses, and filler.
-6. Delete words that add no fact, such as "simply", "seamlessly", "robust", "powerful", and "it is worth noting".
+5. Choose punctuation, tense, and contractions that suit the reader and make the meaning clear.
+6. Remove filler when it adds no fact; do not ban a word when it carries meaning.
 7. Prefer direct words: "use" instead of "utilize", "before" instead of "prior to", and "if" instead of "in the event that".
 8. Put a warning or caution before the risky step. Give the command first and the consequence second.
-9. Use a vertical list for more than two steps or items. Do not nest the list unless the structure requires it.
-10. Keep sentences short, but never remove necessary technical meaning to satisfy a word limit.
-
-Use 20 words as the target maximum for procedural sentences. Use 25 words as the target maximum for descriptive sentences. These are readability targets in pragmatic mode, not permission to alter facts or normative language.
+9. Use lists when they help readers scan items or follow steps. Nest them only when the structure calls for it.
+10. Prefer clear, direct sentences, but never remove necessary technical meaning to make them shorter.
 
 ## Content Patterns
 

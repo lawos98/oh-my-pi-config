@@ -19,7 +19,7 @@ ohMyPi -model=luna -type=backend
 ```
 
 Choose `backend`, `frontend`, `ux`, `pm`, or `research`. Model choices are `luna`,
-`astra`, `sol`, and `f2p`. Omit options to use the configured defaults.
+`astra`, `sol`, `terra`, and `f2p`. Omit options to use the configured defaults.
 
 To inspect the selected catalog without model requests or MCP connections:
 

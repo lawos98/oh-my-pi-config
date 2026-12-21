@@ -10,7 +10,7 @@ instructions, not shell commands or permission sandboxes.
 | [learn](../agent/commands/learn.md) | Extracts verified lessons from this conversation; asks before saving memory or a reusable skill. | `/learn request validation` | All |
 | [developer-docs](../agent/commands/developer-docs.md) | Creates, updates, regenerates or improves source-backed docs and their visuals. `audit` reports gaps without edits. | `/developer-docs regenerate onboarding journeys` | All |
 | [arena](../agent/commands/arena.md) | Compares approaches, then follows the chosen available command's workflow once. | `/arena developer-docs explain the request flow` | All |
-| [pr-comments](../agent/commands/pr-comments.md) | Reads all PR comments, writes `PR_COMMENTS.md`, and applies supported fixes locally. Does not reply on GitHub. | `/pr-comments 42` | Backend, frontend |
+| [pr-comments](../agent/commands/pr-comments.md) | Reads all PR comments, writes `PR_COMMENTS.md`, and applies supported fixes locally. Does not reply on GitHub. | `/pr-comments 42` | All |
 | `research-report` | Saves cited findings locally without editing the research subject. | `/research-report compare deployment options` | Research |
 | [task-context](../agent/commands/task-context.md) | Saves requirements, decisions, acknowledged trade-offs, evidence, full links, paths and pending work in `<TICKET>-CONTEXT.md` at the repository root. | `/task-context` or `/task-context PROJ-123 focus on the pending API design` | All |
 

@@ -31,58 +31,80 @@ models:
       tiny: "github-copilot/gpt-6-luna:off"
   astra:
     modelRoles:
-      default: "openai-codex/gpt-6-astra:low"
-      plan: "openai-codex/gpt-6-astra:low"
-      slow: "openai-codex/gpt-6-astra:low"
-      task: "openai-codex/gpt-6-astra:low"
-      designer: "openai-codex/gpt-6-astra:low"
-      advisor: "openai-codex/gpt-6-astra:low"
-      vision: "openai-codex/gpt-6-astra:low"
-      smol: "openai-codex/gpt-6-astra:low"
-      commit: "openai-codex/gpt-6-astra:low"
-      tiny: "openai-codex/gpt-6-astra:low"
+      default: "openai-codex/gpt-6.3-astra:auto"
+      plan: "openai-codex/gpt-6.3-astra:high"
+      slow: "openai-codex/gpt-6.3-astra:max"
+      task: "openai-codex/gpt-6.3-astra:high"
+      designer: "openai-codex/gpt-6.3-astra:high"
+      advisor: "openai-codex/gpt-6.3-astra:medium"
+      vision: "openai-codex/gpt-6.3-astra:medium"
+      smol: "openai-codex/gpt-6.3-astra:off"
+      commit: "openai-codex/gpt-6.3-astra:minimal"
+      tiny: "openai-codex/gpt-6.3-astra:off"
   astra-github:
     modelRoles:
-      default: "github-copilot/gpt-6-astra:low"
-      plan: "github-copilot/gpt-6-astra:low"
-      slow: "github-copilot/gpt-6-astra:low"
-      task: "github-copilot/gpt-6-astra:low"
-      designer: "github-copilot/gpt-6-astra:low"
-      advisor: "github-copilot/gpt-6-astra:low"
-      vision: "github-copilot/gpt-6-astra:low"
-      smol: "github-copilot/gpt-6-astra:low"
-      commit: "github-copilot/gpt-6-astra:low"
-      tiny: "github-copilot/gpt-6-astra:low"
+      default: "github-copilot/gpt-6.3-astra:auto"
+      plan: "github-copilot/gpt-6.3-astra:high"
+      slow: "github-copilot/gpt-6.3-astra:max"
+      task: "github-copilot/gpt-6.3-astra:high"
+      designer: "github-copilot/gpt-6.3-astra:high"
+      advisor: "github-copilot/gpt-6.3-astra:medium"
+      vision: "github-copilot/gpt-6.3-astra:medium"
+      smol: "github-copilot/gpt-6.3-astra:off"
+      commit: "github-copilot/gpt-6.3-astra:minimal"
+      tiny: "github-copilot/gpt-6.3-astra:off"
   sol:
     modelRoles:
-      default: "openai-codex/gpt-6.1-sol:low"
-      plan: "openai-codex/gpt-6.1-sol:low"
-      slow: "openai-codex/gpt-6.1-sol:low"
-      task: "openai-codex/gpt-6.1-sol:low"
-      designer: "openai-codex/gpt-6.1-sol:low"
-      advisor: "openai-codex/gpt-6.1-sol:low"
-      vision: "openai-codex/gpt-6.1-sol:low"
-      smol: "openai-codex/gpt-6.1-sol:low"
-      commit: "openai-codex/gpt-6.1-sol:low"
-      tiny: "openai-codex/gpt-6.1-sol:low"
+      default: "openai-codex/gpt-6.2-sol:auto"
+      plan: "openai-codex/gpt-6.2-sol:high"
+      slow: "openai-codex/gpt-6.2-sol:max"
+      task: "openai-codex/gpt-6.2-sol:high"
+      designer: "openai-codex/gpt-6.2-sol:high"
+      advisor: "openai-codex/gpt-6.2-sol:medium"
+      vision: "openai-codex/gpt-6.2-sol:medium"
+      smol: "openai-codex/gpt-6.2-sol:off"
+      commit: "openai-codex/gpt-6.2-sol:minimal"
+      tiny: "openai-codex/gpt-6.2-sol:off"
   sol-github:
     modelRoles:
-      default: "github-copilot/gpt-6.1-sol:low"
-      plan: "github-copilot/gpt-6.1-sol:low"
-      slow: "github-copilot/gpt-6.1-sol:low"
-      task: "github-copilot/gpt-6.1-sol:low"
-      designer: "github-copilot/gpt-6.1-sol:low"
-      advisor: "github-copilot/gpt-6.1-sol:low"
-      vision: "github-copilot/gpt-6.1-sol:low"
-      smol: "github-copilot/gpt-6.1-sol:low"
-      commit: "github-copilot/gpt-6.1-sol:low"
-      tiny: "github-copilot/gpt-6.1-sol:low"
+      default: "github-copilot/gpt-6.2-sol:auto"
+      plan: "github-copilot/gpt-6.2-sol:high"
+      slow: "github-copilot/gpt-6.2-sol:max"
+      task: "github-copilot/gpt-6.2-sol:high"
+      designer: "github-copilot/gpt-6.2-sol:high"
+      advisor: "github-copilot/gpt-6.2-sol:medium"
+      vision: "github-copilot/gpt-6.2-sol:medium"
+      smol: "github-copilot/gpt-6.2-sol:off"
+      commit: "github-copilot/gpt-6.2-sol:minimal"
+      tiny: "github-copilot/gpt-6.2-sol:off"
+  terra:
+    modelRoles:
+      default: "openai-codex/gpt-6.1-terra:auto"
+      plan: "openai-codex/gpt-6.1-terra:max"
+      slow: "openai-codex/gpt-6.1-terra:max"
+      task: "openai-codex/gpt-6.1-terra:high"
+      designer: "openai-codex/gpt-6.1-terra:high"
+      advisor: "openai-codex/gpt-6.1-terra:medium"
+      vision: "openai-codex/gpt-6.1-terra:medium"
+      smol: "openai-codex/gpt-6.1-terra:off"
+      commit: "openai-codex/gpt-6.1-terra:minimal"
+      tiny: "openai-codex/gpt-6.1-terra:off"
+  terra-github:
+    modelRoles:
+      default: "github-copilot/gpt-6.1-terra:auto"
+      plan: "github-copilot/gpt-6.1-terra:max"
+      slow: "github-copilot/gpt-6.1-terra:max"
+      task: "github-copilot/gpt-6.1-terra:high"
+      designer: "github-copilot/gpt-6.1-terra:high"
+      advisor: "github-copilot/gpt-6.1-terra:medium"
+      vision: "github-copilot/gpt-6.1-terra:medium"
+      smol: "github-copilot/gpt-6.1-terra:off"
+      commit: "github-copilot/gpt-6.1-terra:minimal"
+      tiny: "github-copilot/gpt-6.1-terra:off"
   f2p:
     settings:
       tools:
-        xdev: true
-        xdevDocs: builtins
-        xdevInlineDevices: []
+        commands: true
       compaction:
         enabled: true
         autoContinue: false
@@ -92,29 +114,30 @@ models:
           threshold: 2
     instructions: |
       Prefer read for static pages and the built-in browser helpers through eval for interactive pages.
-      Read xd://eval/browser before using browser helpers; do not replace them with a custom CDP WebSocket script.
+      Read help://eval/browser before using browser helpers; do not replace them with a custom CDP WebSocket script.
       Inspect the current page and report observed state before choosing an action.
       Do not repeat an action without new evidence that it will advance the task.
       If an attempt makes no progress, explain the blocker and stop rather than retrying with cosmetic changes.
       If raw CDP is genuinely necessary, match responses by request id, handle protocol errors,
       and read Runtime.evaluate values from response.result.result.value; an unrelated event or missing value is not proof of failure.
-      Tool schemas remain available on demand: read xd:// to discover tools and read the selected device before invoking it.
+      Use the current session's tool catalog and read the selected tool's schema before invoking it.
     modelRoles:
-      default: "lm-studio/qwen3.6-uncensored"
-      plan: "lm-studio/qwen3.6-uncensored"
-      slow: "lm-studio/qwen3.6-uncensored"
-      task: "lm-studio/qwen3.6-uncensored"
-      designer: "lm-studio/qwen3.6-uncensored"
-      advisor: "lm-studio/qwen3.6-uncensored"
-      vision: "lm-studio/qwen3.6-uncensored"
-      smol: "lm-studio/qwen3.6-uncensored"
-      commit: "lm-studio/qwen3.6-uncensored"
-      tiny: "lm-studio/qwen3.6-uncensored"
+      default: "lm-studio/qwen4-35b-a3b-uncensored"
+      plan: "lm-studio/qwen4-35b-a3b-uncensored"
+      slow: "lm-studio/qwen4-35b-a3b-uncensored"
+      task: "lm-studio/qwen4-35b-a3b-uncensored"
+      designer: "lm-studio/qwen4-35b-a3b-uncensored"
+      advisor: "lm-studio/qwen4-35b-a3b-uncensored"
+      vision: "lm-studio/qwen4-35b-a3b-uncensored"
+      smol: "lm-studio/qwen4-35b-a3b-uncensored"
+      commit: "lm-studio/qwen4-35b-a3b-uncensored"
+      tiny: "lm-studio/qwen4-35b-a3b-uncensored"
 
 global:
   skills:
     - i-have-adhd
     - grill-me
+    - clear-writing
     - stop-slop
     - simple-english
     - humanizer
@@ -129,6 +152,7 @@ global:
     - service-documentation
   commands:
     - pr-review
+    - pr-comments
     - learn
     - developer-docs
     - arena
@@ -180,8 +204,7 @@ types:
       - quick-pr-creator
       - resolving-merge-conflicts
       - writing-for-agents
-    commands:
-      - pr-comments
+    commands: []
 
   frontend:
     mcpServers:
@@ -217,8 +240,7 @@ types:
       - documentation-and-adrs
       - quick-pr-creator
       - resolving-merge-conflicts
-    commands:
-      - pr-comments
+    commands: []
 
   ux:
     mcpServers:

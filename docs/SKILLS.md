@@ -102,6 +102,7 @@ Examples request a workflow; they do not bypass approval, execution, privacy, or
 | [service-documentation](../agent/skills/service-documentation/SKILL.md) | Build local-first Zensical service documentation sites. | “Create a source-backed service documentation portal.” |
 | [archify](../agent/skills/archify/SKILL.md) | Create requested interactive diagrams or default new-handbook diagrams. | “Make this architecture explorable.” |
 | [hyperframes](../agent/skills/hyperframes/SKILL.md) | Render authorized local video; handbook video requires an explicit request. | “Use HyperFrames to explain this request lifecycle.” |
+| [clear-writing](../agent/skills/clear-writing/SKILL.md) | Make reader-facing prose clear and direct. | “Make this explanation easier to follow.” |
 | [simple-english](../agent/skills/simple-english/SKILL.md) | Write clear, non-normative technical prose. | “Rewrite this runbook in simple English.” |
 | [stop-slop](../agent/skills/stop-slop/SKILL.md) | Remove filler and formulaic prose without changing facts. | “Remove filler from this explanation.” |
 | [humanizer](../agent/skills/humanizer/SKILL.md) | Humanize existing documentation only on explicit request. | “Humanize this documentation without changing its facts.” |

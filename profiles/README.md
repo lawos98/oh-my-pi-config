@@ -18,11 +18,13 @@ Use `--` before prompt text that resembles an option.
 | --- | --- | --- |
 | `luna` | `openai-codex/gpt-6-luna` | Varies by role |
 | `luna-github` | `github-copilot/gpt-6-luna` | Varies by role |
-| `astra` | `openai-codex/gpt-6-astra` | Low for every role |
-| `astra-github` | `github-copilot/gpt-6-astra` | Low for every role |
-| `sol` | `openai-codex/gpt-6.1-sol` | Low for every role |
-| `sol-github` | `github-copilot/gpt-6.1-sol` | Low for every role |
-| `f2p` | `lm-studio/qwen3.6-uncensored` | No reasoning suffix configured |
+| `astra` | `openai-codex/gpt-6.3-astra` | Varies by role |
+| `astra-github` | `github-copilot/gpt-6.3-astra` | Varies by role |
+| `sol` | `openai-codex/gpt-6.2-sol` | Varies by role |
+| `sol-github` | `github-copilot/gpt-6.2-sol` | Varies by role |
+| `terra` | `openai-codex/gpt-6.1-terra` | Varies by role |
+| `terra-github` | `github-copilot/gpt-6.1-terra` | Varies by role |
+| `f2p` | `lm-studio/qwen4-35b-a3b-uncensored` | No reasoning suffix configured |
 
 Every configured role uses its preset's model, including `task`, `smol`, `commit`,
 and `tiny`. Explicit model overrides still win. These names do not guarantee

@@ -7,7 +7,7 @@ commands, skills, and pinned plugin metadata. This is configuration, not an OMP 
 ohMyPi -model=astra -type=research
 ```
 
-Models: `luna`, `astra`, `sol`, their `-github` variants, and `f2p`. Profiles:
+Models: `luna`, `astra`, `sol`, `terra`, their `-github` variants, and `f2p`. Profiles:
 `backend`, `frontend`, `ux`, `pm`, `research`. Each model preset keeps all configured
 roles on that model, including lightweight subagents. Explicit model overrides win.
 
