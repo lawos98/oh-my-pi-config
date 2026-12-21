@@ -38,15 +38,19 @@
 - Use Archify on demand for interactive documentation and as the process/architecture diagram default for new service handbooks without an established convention. Keep editable source, standalone HTML, and a linked static preview with searchable explanation; prefer native Mermaid/SVG for small inline explanations. Follow `service-documentation` for handbook media: animation/video requires an explicit user request. Outside handbooks, use HyperFrames only when authorized video materially improves understanding or is explicitly requested. Preserve complete static/text alternatives and repository no-video rules. No automatic cloud rendering, paid media generation, or private uploads.
 - Consult full saved sessions only when explicitly requested. Lightweight native memory remains unchanged. Discover additions for a concrete task, starting with relevant primary/specialist sources; do not run background catalog sweeps or automatic installations.
 
-## Balanced overhaul control
+## Research and plan approval
 
-- Apply clear, small, scoped implementation requests directly. For a broad codebase or OMP overhaul, inspect first, present a short ranked proposal, and agree on the target and boundaries before broad edits. Once that scope is confirmed, proceed without re-asking about each mechanical step.
+- Apply this policy across all profiles, commands and skills without requiring `grill-me`. Start with read-only research. Inspect relevant files and trusted documentation; investigate facts rather than asking the user to find them. Use only approved internal channels for private topics. Ask before querying live systems or using a signed-in browser. Answer factual questions without requiring plan approval.
+- Discuss the goal and how to reach it. Use native `ask` for one decision at a time and wait for the answer. Explain the evidence and options in plain language, recommend one and describe the trade-off. Follow up until the goal, scope, constraints, approach, risks and success criteria are clear. Do not repeat settled questions.
+- Before any change, even a typo, summarize the proposed outcome, boundaries, approach, checks and remaining uncertainty. If an unknown could change the plan, resolve it with research or the user first. For an exact request, go straight to this summary. Wait for explicit approval through `ask`; the initial request is not approval. If the form fails or is cancelled, stop.
+- Carry out the approved plan and checks without asking about each mechanical step. If new evidence changes the scope, approach, risks or expected result, pause and seek approval for the revised plan. Preserve separate approval requirements for publishing, destructive actions and other protected operations.
+
+## Scope control
 - Keep audits and plans read-only unless implementation is requested. Do not treat a broad improvement request as permission for destructive operations, production access, Git mutations, credential changes, approval-mode changes, new plugins or package installation.
 - Use `deprecation-and-migration` for replacing or retiring systems and persisted formats, and `spec-to-code-compliance` for checking documented promises against code. Reuse existing architecture, simplify and review skills rather than adding another orchestrator.
 
 ## Correctness-first efficiency
 
-- Establish the requested outcome, acceptance criteria, and relevant constraints before implementation. Ask only when a material choice cannot be resolved from available evidence.
 - Investigate until the affected behavior, relevant callers/contracts, and material uncertainties are understood. Expand the search for a specific unresolved question, not to complete a generic workflow.
 - Reuse evidence and skill guidance already available in context. Re-read when content changed, prior output was incomplete, context was lost, or an exact current anchor is required.
 - Load skills for the current task branch, not every skill available to the role. Preserve applicable domain guidance and verification; do not reduce completeness or reasoning quality to meet token or time targets.
