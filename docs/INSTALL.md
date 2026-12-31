@@ -58,7 +58,7 @@ ln -s "$HOME/.omp/bin/ohMyPi.mjs" "$HOME/.local/bin/ohMyPi"
    Backups may contain credentials and session data; never commit them.
 2. Compare the current configuration with this checkout. Merge `agent/config.yml`
    and rule files deliberately; do not overwrite unrelated preferences.
-3. Update `bin/`, `profiles/`, the five files in `agent/commands/` and the reviewed
+3. Update `bin/`, `profiles/`, `agent/themes/`, the five files in `agent/commands/` and the reviewed
    skill trees with their support files. Merge local edits from
    `profiles/commands/research-report.md` into `agent/commands/research-report.md`
    before retiring the old copy. List the five required commands once under
@@ -107,7 +107,7 @@ the checkout root:
 
 ```sh
 mkdir -p "$HOME/.omp/agent/themes"
-cp -i agent/themes/titanium-ultraviolet.json "$HOME/.omp/agent/themes/"
+cp -i agent/themes/titanium-ultraviolet.json agent/themes/titanium-ultraviolet-jediterm.json "$HOME/.omp/agent/themes/"
 ```
 
 Print the appearance settings from the [shared configuration](../agent/config.yml):
@@ -126,6 +126,7 @@ matching keys rather than appending duplicates. Do not overwrite the entire file
 - **Theme:** `theme.dark` selects [Titanium Ultraviolet](../agent/themes/titanium-ultraviolet.json).
   `theme.light` selects `obsidian`. To use the purple palette in both modes,
   set both values to `titanium-ultraviolet`.
+- **JetBrains:** The [launcher](../bin/README.md#jetbrains-terminals) selects the JediTerm variant automatically for interactive JediTerm sessions.
 - **Status bar:** `statusLine` uses a custom Powerline layout with embedded context.
   `leftSegments` controls the order of the model, mode, project path, Git state,
   usage, PR, context and cost indicators. `rightSegments` puts the session name
@@ -143,13 +144,14 @@ is missing, check the active light or dark mode and the theme filename.
 ```sh
 ohMyPi -model=astra -type=research --inspect
 ohMyPi -model=luna -type=backend --inspect
+ohMyPi -type=master --inspect
 ```
 
-Both profiles should list the same [five commands](COMMANDS.md) in `fileCommands`,
-including `research-report`, and include `research-writing` in `skills`.
+All three examples should list the [five commands](COMMANDS.md) in `fileCommands`,
+including `research-report`. The first two include `research-writing` in `skills`.
+`master` shows `["*"]` for both `skills` and `mcpServers`.
 `unavailableCommands` should be empty. Inspection does not start OMP, discover
 installed skills, authenticate providers or connect to MCP servers.
-
 ## Public-copy boundaries
 
 - Private MCP definitions and internal runbooks are not exported.

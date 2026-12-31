@@ -162,6 +162,9 @@ global:
     - github:github
 
 types:
+  master:
+    allResources: true
+
   backend:
     mcpServers:
       - gitnexus

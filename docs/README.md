@@ -18,7 +18,7 @@ From your project directory:
 ohMyPi -model=luna -type=backend
 ```
 
-Choose `backend`, `frontend`, or `research`. Model choices are `luna`,
+Choose `backend`, `frontend`, `research`, or `master`. Model choices are `luna`,
 `astra`, `sol`, `terra`, and `f2p`. Omit options to use the configured defaults.
 
 To inspect the selected catalog without model requests or MCP connections:
@@ -38,7 +38,7 @@ skills, providers or MCP servers. Restart OMP after resource changes.
 - **Plugin or extension:** adds host capabilities or resources; may execute code.
 - **MCP integration:** connects to tools outside the core assistant; needs separate setup.
 
-Profiles expose selected resources; they are not permission sandboxes. Plain
+`master` leaves all enabled skills and MCP servers available. No profile is a permission sandbox. Plain
 `omp` does not apply the launcher's profile filtering. Availability does not grant
 permission to publish, install packages, access production, or spend money.
 

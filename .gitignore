@@ -26,6 +26,7 @@
 !/agent/themes/
 /agent/themes/*
 !/agent/themes/titanium-ultraviolet.json
+!/agent/themes/titanium-ultraviolet-jediterm.json
 !/agent/commands/
 /agent/commands/*
 !/agent/commands/pr-review.md

@@ -11,6 +11,7 @@ it does not replace provider authentication or the global configuration.
 | `response-rules-reminder.md` | Concise reporting and one decision at a time through native `ask` |
 | `mcp.json` | Public GitNexus-only example; merge it with private connections locally |
 | `themes/titanium-ultraviolet.json` | Custom dark theme selected by `config.yml` |
+| `themes/titanium-ultraviolet-jediterm.json` | Launcher theme for interactive JetBrains terminals |
 | [commands](../docs/COMMANDS.md) | Named prompt workflows |
 | [skills](skills/README.md) | Curated task guidance |
 

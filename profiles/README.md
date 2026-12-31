@@ -47,12 +47,18 @@ or MCP servers.
 
 | Type | Intended work |
 | --- | --- |
+| `master` | All enabled skills and MCP servers, including locally configured integrations |
 | `backend` | Kotlin, Spring, APIs, PostgreSQL, and observability |
 | `frontend` | TypeScript, React, browser behavior, and interface implementation |
 | `research` | Cited research, technical documentation, specifications, ADRs, handbook design, media analysis, and authorized reverse engineering |
 
-Each type adds its own skills and MCP servers to the global lists. Duplicate names
-are removed. Model and type are independent. All profiles share the same
+`backend`, `frontend`, and `research` combine their skills and MCP servers with the
+global lists and remove duplicates. `master` sets `allResources: true` instead.
+`ohMyPi -type=master --inspect` shows `["*"]` for skills and MCP servers because
+OMP discovers them at launch. This does not enable disabled integrations.
+The limited `-model=local` mode ignores profile resources even with `master`.
+
+All standard model presets and profiles share the same
 [five commands](../docs/COMMANDS.md), including `/research-report` and its
 global `research-writing` skill.
 
@@ -76,7 +82,7 @@ Request specifications and ADRs in natural language. Substantial documentation i
 ## Boundaries
 
 The launcher adds a temporary settings overlay and status label.
-It passes skill and MCP names to OMP. Project, built-in and plugin commands
+It passes skill and MCP names to OMP except in `master`. Project, built-in and plugin commands
 remain available. Profile selection is not a sandbox.
 
 Extra native `--config` files load before the launcher overlay. Native role flags

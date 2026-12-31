@@ -87,6 +87,16 @@ async function launch(options, plan) {
       process.exitCode = await child.exited;
       return;
     }
+    if (process.stdout.isTTY && process.env.TERMINAL_EMULATOR === "JetBrains-JediTerm") {
+      // Let OMP redraw on resize instead of letting JediTerm reflow full-width rows.
+      const terminalConfig = join(temp, "terminal.yml");
+      const theme = "titanium-ultraviolet-jediterm";
+      await Bun.write(terminalConfig, Bun.YAML.stringify({
+        tui: { screen: "fullscreen" },
+        theme: { dark: theme, light: theme },
+      }));
+      options.configs.unshift(terminalConfig);
+    }
     const overlay = join(temp, "config.yml");
     await Bun.write(overlay, Bun.YAML.stringify({ ...plan.modelSettings, modelRoles: plan.modelRoles }));
     await Bun.write(join(temp, "index.js"), `export default function (pi) {
@@ -106,7 +116,7 @@ async function launch(options, plan) {
       omp, "--cwd", options.cwd,
       ...options.configs.flatMap(path => ["--config", path]),
       "--config", overlay, ...modelArgs,
-      "--skills", plan.skills.join(","), "--only-mcp", plan.mcpServers.join(","),
+      ...(plan.allResources ? [] : ["--skills", plan.skills.join(","), "--only-mcp", plan.mcpServers.join(",")]),
       "--extension", temp, ...options.forwarded,
     ], { stdin: "inherit", stdout: "inherit", stderr: "inherit" });
     process.exitCode = await child.exited;
@@ -131,6 +141,8 @@ Profiles: ${Object.keys(manifest.types).join(", ")}
 --inspect reports local selections without starting OMP, calling a model, or connecting MCPs.
 
 Profiles scope skills and MCP servers. Commands in agent/commands are global.
+-type=master uses all enabled resources (* means native discovery in --inspect).
+-model=local ignores profile resources, including master.
 Project and plugin commands remain native. This isn't a permission boundary.
 `);
     return;
@@ -157,13 +169,14 @@ Project and plugin commands remain native. This isn't a permission boundary.
     return launch(options, plan);
   }
   const modelProfile = select(manifest.models, model, "model");
-  const skills = resourceNames(manifest.global, selected, "skills");
-  const mcpServers = resourceNames(manifest.global, selected, "mcpServers");
+  const allResources = selected.allResources === true;
+  const skills = allResources ? ["*"] : resourceNames(manifest.global, selected, "skills");
+  const mcpServers = allResources ? ["*"] : resourceNames(manifest.global, selected, "mcpServers");
   if (!skills.length || !mcpServers.length) throw new Error("An empty skill or MCP selection would load all resources");
   const plan = {
     model, type, cwd: options.cwd, manifest: manifestPath, statusLabel: `${model} - ${type}`,
     modelRoles: modelProfile.modelRoles, modelSettings: modelProfile.settings ?? {},
-    modelInstructions: modelProfile.instructions ?? "", skills, mcpServers,
+    modelInstructions: modelProfile.instructions ?? "", allResources, skills, mcpServers,
   };
   if (typeof plan.modelRoles?.default !== "string" || !plan.modelRoles.default) {
     throw new Error(`Missing default model for '${model}'`);

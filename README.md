@@ -8,7 +8,7 @@ ohMyPi -model=astra -type=research
 ```
 
 Models: `luna`, `astra`, `sol`, `terra`, their `-github` variants, and `f2p`. Profiles:
-`backend`, `frontend`, and `research`. Each model preset keeps all configured
+`backend` (default), `frontend`, `research`, and `master`. Each model preset keeps all configured
 roles on that model, including lightweight subagents. Explicit model overrides win.
 
 For a short task with the `f2p` model and no profile resources, use
@@ -47,7 +47,8 @@ Find available workflows in the [quick reference](docs/README.md):
 - Project-scoped Mnemopi recall and retention are enabled. Passive learning is
   enabled; extra post-stop capture turns are disabled. Recalled text can enter
   a cloud model's context. Local storage does not mean offline processing.
-- Profiles filter available resources. They are not permission sandboxes.
+- `master` uses every enabled skill and MCP server without profile filters.
+  The other profiles narrow the selection. None is a permission sandbox.
 - Browser relay is enabled by default and can use your signed-in Chrome session.
   Set `PI_BROWSER_RELAY=0` for a launch to disable it; do not assume an isolated browser.
 - Provider authentication, private MCP connections, local models, and executable

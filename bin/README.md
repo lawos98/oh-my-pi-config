@@ -20,6 +20,8 @@ Run these examples from the setup root. If you create an `ohMyPi` executable lin
 ## Behavior
 
 The launcher combines global and profile-specific skills and MCP names.
+`-type=master` omits both filters, leaving discovery to OMP. Its inspection
+output shows `*` instead of enumerating installed skills and MCP servers.
 OMP loads all five [commands](../docs/COMMANDS.md) from `agent/commands/`
 globally. The launcher checks `global.commands` against this folder before launch.
 Additional Markdown commands need no profile entry.
@@ -32,6 +34,13 @@ It does not check installed skills, MCP connections or provider access.
 Browser relay is enabled by default and may operate your signed-in Chrome session.
 Set `PI_BROWSER_RELAY=0 ohMyPi ...` to disable it for a launch. This is separate
 from skill and MCP filtering.
+
+## JetBrains terminals
+
+When stdout is a terminal and `TERMINAL_EMULATOR=JetBrains-JediTerm`, standard
+launches use fullscreen mode and the [JediTerm theme](../agent/themes/titanium-ultraviolet-jediterm.json)
+so OMP can redraw after a resize. Explicit `--config` overlays take precedence.
+Other terminals, redirected output, and limited local mode skip this adjustment.
 
 ## Limited LM Studio mode
 
